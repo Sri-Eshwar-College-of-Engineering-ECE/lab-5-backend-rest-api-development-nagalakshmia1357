@@ -1,0 +1,11 @@
+com\example\GlobalExceptionHandler.class
+com\example\UserResourceManagementApplication.class
+com\example\UserService.class
+com\example\ResourceRepository.class
+com\example\ResourceService.class
+com\example\UserRepository.class
+com\example\User.class
+com\example\ResourceRestController.class
+com\example\ApiError.class
+com\example\Resource.class
+com\example\UserRestController.class
